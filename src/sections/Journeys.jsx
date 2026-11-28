@@ -9,7 +9,7 @@ export default function Journeys() {
             <p className="eyebrow">Just want a holiday?</p>
             <h2>Popular journeys</h2>
           </div>
-          <a className="btn btn-ghost text-navy max-sm:hidden" href="#enquire">See all journeys</a>
+          <a className="btn btn-ghost text-primary max-sm:hidden" href="#enquire">See all journeys</a>
         </div>
         <div className="rail mt-11 grid grid-cols-4 gap-5 [--rail-w:66%] max-lg:grid-cols-2 max-sm:mt-6">
           {journeys.map((j) => (

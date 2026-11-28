@@ -35,7 +35,7 @@ export const purposeOptions = [
 export const finderPlaces = ['France', 'Germany', 'Switzerland', 'Dubai', 'Maldives', 'Anywhere']
 
 export const heroFacts = [
-  { value: '50,000+', label: 'visas handled by our team' },
+  { value: '5,00,000+', label: 'visas handled by our team' },
   { value: 'XX', label: 'countries our directors have travelled' }, // EDIT
   { value: '6', label: 'kinds of purpose trips' },
 ]
@@ -106,106 +106,6 @@ export const exampleTrip = {
   ],
   includes: ['Visa', 'Flights', 'Hotels', 'Meetings arranged', 'Malayalam-speaking guide'],
 }
-
-/* The four directors. To add a photo (portrait, 4:5), save two WebP files in
-   public/assets/img/directors/: name.webp (800x1000) and name-400.webp (400x500),
-   then set photo: '/assets/img/directors/name.webp'. */
-export const directors = [
-  {
-    id: 'dr-huzair',
-    name: 'Dr. Huzair',
-    photo: '/assets/img/directors/dr-huzair.webp',
-    cardRole: 'Doctor · Professor · Traveller',
-    cardStat: { value: 'XX', label: 'countries travelled, and still counting' }, // EDIT
-    cardLeads: 'Leads: study visits · medical tours',
-    eyebrow: 'Doctor · Professor · Traveller',
-    lead: 'A doctor and professor who has made travel a second profession. He has walked the campuses, hospitals and cities that most students and doctors only read about, and he leads the trips that need that kind of eye.',
-    stats: [
-      { value: 'XX', label: 'countries travelled' }, // EDIT
-      { value: 'XX', label: 'universities visited' }, // EDIT
-    ],
-    lists: [
-      // EDIT: his real list of countries
-      { label: 'Countries visited', items: ['Country', 'Country', 'Country', 'Country', 'Country', '+ more'] },
-      { label: 'Trips he leads', items: ['Study abroad visits', 'Medical and professional tours'], highlight: true },
-    ],
-    cta: 'Travel with Dr. Huzair',
-    second: { text: 'Instagram', href: '#' }, // EDIT
-  },
-  {
-    id: 'hazeeb',
-    name: 'Hazeeb',
-    photo: '', // EDIT
-    cardRole: 'Director · Visa expert',
-    cardStat: { value: '50,000+', label: 'visas set up across different countries' },
-    cardLeads: 'Leads: business trips · visas',
-    eyebrow: 'Director · Visa expert',
-    // EDIT: add his company name if he wants it shown
-    lead: 'Director of one of South India’s well-known travel and visa companies. Over the years his team has set up more than 50,000 visas for travellers to countries around the world, so the hardest part of your trip is already his daily work.',
-    stats: [
-      { value: '50,000+', label: 'visas set up' },
-      { value: 'XX+', label: 'countries covered' }, // EDIT
-    ],
-    lists: [
-      { label: 'Visa help for', items: ['Schengen (Europe)', 'UAE', 'UK', 'Singapore', 'Malaysia', '+ more'] },
-      { label: 'Trips he leads', items: ['Business discovery', 'Visa assistance'], highlight: true },
-    ],
-    cta: 'Travel with Hazeeb',
-    second: { text: 'Visa help', href: '/#visa' },
-  },
-  {
-    id: 'foodie-sha',
-    name: 'Foodie Sha',
-    photo: '', // EDIT
-    cardRole: 'Food and travel influencer, Kerala',
-    cardStat: { value: 'XXk', label: 'followers on Instagram' }, // EDIT
-    cardLeads: 'Leads: food trails',
-    eyebrow: 'Food and travel influencer',
-    lead: 'One of Kerala’s best-known food and travel creators. Sha finds the dishes, streets and small kitchens that never make it into a guidebook, and on a Vaccatio food trail you eat where Sha eats.',
-    stats: [
-      { value: 'XXk', label: 'followers on Instagram' }, // EDIT
-      { value: 'XX', label: 'countries tasted' }, // EDIT
-    ],
-    // EDIT: replace each with a Reel thumbnail and the Reel link
-    reels: [
-      { img: img('photo-f40707432-500.webp'), href: '#' },
-      { img: img('photo-f99541774-500.webp'), href: '#' },
-      { img: img('photo-f95541390-500.webp'), href: '#' },
-      { img: img('photo-f64964865-500.webp'), href: '#' },
-    ],
-    lists: [{ label: 'Trips Sha leads', items: ['Food trails'], highlight: true }],
-    cta: 'Travel with Foodie Sha',
-    second: { text: 'Follow on Instagram', href: '#' }, // EDIT
-  },
-  {
-    id: 'cp-suhail',
-    name: 'CP Suhail',
-    photo: '/assets/img/directors/cp-suhail.webp',
-    cardRole: 'Motivational speaker · Trainer',
-    cardStat: { value: 'XX+', label: 'people trained on stage and in teams' }, // EDIT
-    eyebrow: 'Motivational speaker · Trainer',
-    quote: '“A trip changes you only when you go with a reason.”', // EDIT: a real line he uses
-    lead: 'A motivational speaker and trainer who works with students, professionals and business teams. His leadership retreats take a group abroad and turn the journey itself into the training.',
-    stats: [
-      { value: 'XX+', label: 'people trained' }, // EDIT
-      { value: 'XX+', label: 'sessions on stage' }, // EDIT
-    ],
-    lists: [
-      { label: 'Topics', items: ['Leadership', 'Motivation', 'Team building', 'Goal setting'] },
-      { label: 'Trips he leads', items: ['Leadership retreats', 'Team trips'] },
-    ],
-    cta: 'Travel with CP Suhail',
-    second: { text: 'Instagram', href: '#' }, // EDIT
-  },
-]
-export const directorById = Object.fromEntries(directors.map((d) => [d.id, d]))
-
-/* Foodie Sha's homepage card tiles */
-export const shaCardTiles = [
-  { src: img('photo-f40707432-500.webp'), w: 500, h: 333 },
-  { src: img('photo-f99541774-500.webp'), w: 500, h: 334 },
-  { src: img('photo-f95541390-500.webp'), w: 500, h: 281 },
-]
 
 export const journeys = [
   { title: 'Switzerland', text: '7 days · Lucerne, Interlaken', photo: 'f95541390', h: 540, srcset: true, alt: 'Green alpine meadow below snowy peaks' },

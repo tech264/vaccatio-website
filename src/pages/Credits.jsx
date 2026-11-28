@@ -23,10 +23,10 @@ export default function Credits() {
   }, [])
 
   return (
-    <div className="min-h-screen bg-sand text-base leading-[1.7] [&_a]:text-orange-d [&_a]:underline">
+    <div className="min-h-screen bg-cream text-base leading-[1.7] [&_a]:text-primary-light [&_a]:underline">
       <main className="mx-auto max-w-[760px] px-5 py-14">
         <p><Link to="/">← Back to Vaccatio</Link></p>
-        <h1 className="my-5 text-[32px] text-navy">Photo credits</h1>
+        <h1 className="my-5 text-[32px] text-primary">Photo credits</h1>
         <p>
           Photographs on this site come from Wikimedia Commons and are used under the licences below. Some have been cropped, resized or colour-adjusted.
         </p>

@@ -19,7 +19,8 @@ Upload **the contents of `dist/`** to your host.
 ## Where to edit things
 | What | File |
 |---|---|
-| **Almost all text, numbers, trips, directors, WhatsApp number** | `src/data/site.js` |
+| **Almost all text, numbers, trips, WhatsApp number** | `src/data/site.js` |
+| **Directors (bio, stats, photo, chips, theme)** | `src/data/directors.js` |
 | Colours, fonts, buttons | `src/index.css` (the `@theme` block at the top) |
 | Photo and video credits | `src/data/credits.js` |
 | Homepage sections | `src/sections/*.jsx` (Hero, Purposes, FeaturedTrip, DirectorsPreview, Journeys, Visa, Steps, Reviews, Enquiry) |
@@ -30,7 +31,7 @@ Upload **the contents of `dist/`** to your host.
 ## Before going live
 1. **WhatsApp number:** at the top of `src/data/site.js`, set `WHATSAPP_NUMBER` (for example `919876543210`).
 2. **Everything marked `XX` or `EDIT`** in `src/data/site.js`: stats, Dr. Huzair's list of countries, Hazeeb's company name, Foodie Sha's Reel links, CP Suhail's real quote.
-3. **Director photos:** save each photo as `public/assets/img/directors/<name>.jpg` (portrait, 4:5), then set `photo: '/assets/img/directors/dr-huzair.jpg'` for that director in `src/data/site.js`. The photo then shows on the homepage card and the directors page.
+3. **Director photos:** save each photo as `public/assets/img/directors/<name>.jpg` (portrait, 4:5), then set `photo: '/assets/img/directors/dr-huzair.jpg'` for that director in `src/data/directors.js`. The photo then shows in the directors section on the homepage.
 4. **Social links:** `social` in `src/data/site.js`.
 5. **Reviews:** add real Google reviews to `reviews` in `src/data/site.js`. The section shows up by itself once the list is not empty.
 6. **Hero video:** to use your own video, replace `hero-4k.mp4`, `hero.mp4`, `hero-720.mp4` and `hero-poster.jpg` in `public/assets/video/`.
@@ -38,7 +39,7 @@ Upload **the contents of `dist/`** to your host.
 8. After you buy the domain, add `<link rel="canonical" href="https://yourdomain/">` to `index.html` and use a full `https://` URL for `og:image`.
 
 ## Hosting
-The site has two pages (`/` and `/directors`), so the host must send every address to `index.html`:
+The site is a single page (plus `/credits`), and old `/directors` links redirect to `/#directors`, so the host must send every address to `index.html`:
 - **Netlify / Cloudflare Pages:** handled by `public/_redirects` (already included).
 - **Hostinger or any Apache host:** handled by `public/.htaccess` (already included).
 - **Vercel:** add a `vercel.json` with `{ "rewrites": [{ "source": "/(.*)", "destination": "/" }] }`.

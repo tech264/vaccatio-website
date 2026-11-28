@@ -33,7 +33,7 @@ export default function Enquiry({ form, setField, nameRef }) {
     window.open(waLink(lines.join('\n')), '_blank', 'noopener')
   }
 
-  const label = 'flex flex-col gap-1.5 text-[13px] font-bold text-navy'
+  const label = 'flex flex-col gap-1.5 text-[13px] font-bold text-primary'
   const err = 'text-[13px] font-semibold text-error empty:hidden'
 
   return (
@@ -48,7 +48,7 @@ export default function Enquiry({ form, setField, nameRef }) {
           </a>
         </div>
 
-        <form noValidate onSubmit={submit} className="grid grid-cols-2 gap-4 rounded-[20px] bg-sand p-8 max-sm:grid-cols-1 max-sm:p-[22px]">
+        <form noValidate onSubmit={submit} className="grid grid-cols-2 gap-4 rounded-[20px] bg-cream p-8 max-sm:grid-cols-1 max-sm:p-[22px]">
           <label className={label}>
             Your name
             <input ref={nameRef} className="field" name="name" autoComplete="name" placeholder="Arjun Menon…" required

@@ -15,7 +15,7 @@ const cols = [
   {
     title: 'Company',
     links: [
-      ['Our directors', '/directors'],
+      ['Our directors', '/#directors'],
       ['Visa help', '/#visa'],
       ['Contact', '/#enquire'],
     ],
@@ -23,13 +23,13 @@ const cols = [
 ]
 
 export default function Footer() {
-  const a = 'no-underline hover:text-white'
+  const a = 'no-underline hover:text-gold-light'
   return (
-    <footer className="bg-night pt-16 pb-8 text-[15px] text-white/70">
+    <footer className="border-t-[3px] border-gold bg-primary-dark pt-16 pb-8 text-[15px] text-white/70">
       <div className="wrap">
         <div className="grid grid-cols-[1.4fr_1fr_1fr_1fr] gap-8 max-lg:grid-cols-2">
           <div>
-            <Logo className="text-white" />
+            <Logo variant="light" />
             <p className="mt-4 max-w-[300px]">Travel with a purpose. Business, study, food and leisure trips from Kerala.</p>
           </div>
           {cols.map((c) => (
@@ -53,7 +53,7 @@ export default function Footer() {
         </div>
         <div className="mt-12 flex flex-wrap justify-between gap-4 border-t border-white/10 pt-6 text-[13px]">
           <span>© {new Date().getFullYear()} Vaccatio</span>
-          <Link to="/credits" className="underline underline-offset-[3px] hover:text-white">Photo credits</Link>
+          <Link to="/credits" className="underline underline-offset-[3px] hover:text-gold-light">Photo credits</Link>
         </div>
       </div>
     </footer>

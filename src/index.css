@@ -2,30 +2,33 @@
 
 /* ============================================================
    Vaccatio design tokens. Change a colour here and it changes
-   everywhere (bg-navy, text-orange, border-line, ...).
+   everywhere (bg-primary, text-gold-dark, border-line, ...).
+   Brand: deep emerald green + gold, from the Vaccatio logo.
    Breakpoints: max-lg = 1000px and below, max-sm = 620px and below.
    ============================================================ */
 @theme {
   --breakpoint-sm: 621px;
   --breakpoint-lg: 1001px;
 
-  --color-navy: #13283F;
-  --color-navy-2: #1C3956;
-  --color-night: #0D1C2D;
-  --color-orange: #E0703A;
-  --color-orange-d: #C45A27;
-  --color-peach: #F6B48D;
-  --color-sand: #F5EFE6;
-  --color-sand-2: #EBE2D4;
-  --color-ink: #1A1D21;
-  --color-muted: #5D646C;
-  --color-line: #E3DACB;
-  --color-wa: #1F9D55;
-  --color-wa-d: #178246;
+  --color-primary: #005A4C;
+  --color-primary-dark: #00443A;
+  --color-primary-light: #0B6E5E;
+  --color-gold: #C9A46A;
+  --color-gold-light: #E3C590;
+  --color-gold-dark: #A8834A;
+  --color-cream: #F8F5EE;
+  --color-cream-2: #EDE6D6;
+  --color-ink: #1E2B28;
+  --color-muted: #5E6B67;
+  --color-line: #E4DECF;
   --color-error: #B3261E;
 
-  --font-serif: "Fraunces", Georgia, serif;
-  --font-sans: "Manrope", system-ui, sans-serif;
+  /* Gradients (used via .bg-brand-gradient and .bg-gold-gradient below) */
+  --gradient-brand: linear-gradient(135deg, #005A4C 0%, #00443A 100%);
+  --gradient-gold: linear-gradient(135deg, #E3C590 0%, #C9A46A 50%, #A8834A 100%);
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
 
   --radius-card: 14px;
 
@@ -53,14 +56,23 @@
     font-family: var(--font-serif);
     font-weight: 600;
     line-height: 1.12;
-    letter-spacing: -.01em;
+    letter-spacing: -.005em;
     text-wrap: balance;
   }
+  h1.uppercase, h2.uppercase, h3.uppercase { letter-spacing: .05em; }
+  h2 { color: var(--color-primary); }
+  /* Headings on dark or gold backgrounds take the surrounding text colour */
+  .bg-primary h1, .bg-primary h2, .bg-primary h3,
+  .bg-primary-dark h1, .bg-primary-dark h2, .bg-primary-dark h3,
+  .hero h1, .hero h2, [class*="text-white"] h2, [class*="text-primary-dark"] h2 { color: inherit; }
   h2 { font-size: clamp(32px, 4vw, 48px); }
   [id] { scroll-margin-top: 84px; }
-  a, button, select { touch-action: manipulation; -webkit-tap-highlight-color: rgba(224, 112, 58, .2); }
+  a, button, select { touch-action: manipulation; -webkit-tap-highlight-color: rgba(201, 164, 106, .25); }
   button { cursor: pointer; }
-  :focus-visible { outline: 3px solid var(--color-orange); outline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--color-gold-dark); outline-offset: 3px; }
+  header :focus-visible, footer :focus-visible, .bg-primary :focus-visible, .bg-primary-dark :focus-visible, .hero :focus-visible {
+    outline-color: var(--color-gold-light);
+  }
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; scroll-behavior: auto !important; }
   }
@@ -77,8 +89,12 @@
   .eyebrow {
     margin: 0 0 14px;
     font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
-    color: var(--color-orange);
+    color: var(--color-primary-light);
+    display: flex; align-items: center; gap: 10px;
   }
+  /* thin gold rule before every section label */
+  .eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--gradient-gold); flex: none; }
+  .bg-primary .eyebrow, .bg-primary-dark .eyebrow, .hero .eyebrow { color: var(--color-gold-light); }
   .lead { margin: 16px 0 0; max-width: 620px; font-size: 18px; color: var(--color-muted); }
 
   .btn {
@@ -89,13 +105,16 @@
   }
   .btn:hover { transform: translateY(-2px); }
   .btn:active { transform: translateY(0) scale(.98); }
-  .btn-primary { background: var(--color-orange); color: #fff; }
-  .btn-primary:hover { background: var(--color-orange-d); }
-  .btn-ghost { border-color: currentColor; }
-  .btn-light { background: #fff; color: var(--color-orange-d); }
-  .btn-light:hover { background: var(--color-sand); }
-  .btn-wa { background: var(--color-wa); color: #fff; padding: 11px 18px; font-size: 14px; }
-  .btn-wa:hover { background: var(--color-wa-d); }
+  /* Primary: gold gradient, dark green text. Hover: brighter gold + soft shadow. */
+  .btn-primary, .btn-wa { background: var(--gradient-gold); color: var(--color-primary-dark); border-color: transparent; }
+  .btn-primary:hover, .btn-wa:hover { filter: brightness(1.08) saturate(1.05); box-shadow: 0 8px 20px rgba(168, 131, 74, .35); }
+  .btn-wa { padding: 11px 18px; font-size: 14px; }
+  /* Secondary: transparent, 1px gold border + gold text (dark gold on light backgrounds), fills gold on hover */
+  .btn-ghost { background: transparent; border: 1px solid var(--color-gold); color: var(--color-gold-dark); }
+  .btn-ghost:hover { background: var(--color-gold); color: var(--color-primary-dark); }
+  /* Sits on gold sections */
+  .btn-light { background: var(--color-primary-dark); color: var(--color-gold-light); }
+  .btn-light:hover { background: var(--color-primary); }
 
   .tag {
     display: inline-block; padding: 5px 11px; border-radius: 999px;
@@ -119,27 +138,34 @@
   }
 
   .field {
-    padding: 13px 14px; border: 1px solid var(--color-line); border-radius: 10px;
+    padding: 13px 14px; border: 1px solid #D5D5D0; border-radius: 10px;
     background: #fff; color: var(--color-ink); font: 500 16px var(--font-sans);
   }
+  .field:focus, .field:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 0; border-color: var(--color-gold-dark); }
   .field[aria-invalid="true"] { border-color: var(--color-error); }
+
+  /* Cards: white, soft shadow, thin gold top border */
+  .card-gold { background: #fff; border-top: 3px solid var(--color-gold); box-shadow: 0 6px 22px rgba(0, 68, 58, .08); }
 
   .skip { position: absolute; left: -999px; top: 8px; z-index: 99; background: #fff; padding: 8px 14px; }
   .skip:focus { left: 8px; }
 }
 
+.bg-brand-gradient { background: var(--gradient-brand); }
+.bg-gold-gradient { background: var(--gradient-gold); }
+
 /* Decorative layers that are easier to read as CSS than as utilities */
 .hero-shade {
   background:
-    linear-gradient(90deg, rgba(10, 22, 36, .78) 0%, rgba(10, 22, 36, .4) 45%, rgba(10, 22, 36, 0) 100%),
-    linear-gradient(0deg, rgba(10, 22, 36, .55), transparent 40%);
+    linear-gradient(90deg, rgba(0, 68, 58, .86) 0%, rgba(0, 90, 76, .5) 45%, rgba(0, 90, 76, .1) 100%),
+    linear-gradient(0deg, rgba(0, 44, 38, .6), transparent 40%);
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero { background: #13283F url(/assets/video/hero-poster.jpg) center / cover; }
+  .hero { background: #005A4C url(/assets/video/hero-poster.jpg) center / cover; }
 }
 .card-shade::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(0deg, rgba(10, 22, 36, .88), rgba(10, 22, 36, .05) 60%);
+  background: linear-gradient(0deg, rgba(0, 44, 38, .9), rgba(0, 68, 58, .05) 60%);
 }
 .dots-14 {
   background-image: radial-gradient(rgba(255, 255, 255, .14) 1.2px, transparent 1.3px);
@@ -170,4 +196,10 @@
 .reel-play::after {
   content: "▶"; position: absolute; left: 8px; bottom: 6px;
   color: #fff; font-size: 12px; text-shadow: 0 1px 4px rgba(0, 0, 0, .6);
+}
+
+/* Thin gold divider under the hero headline */
+.hero h1::after {
+  content: ""; display: block; width: 72px; height: 3px; margin-top: 22px;
+  background: var(--gradient-gold); border-radius: 2px;
 }

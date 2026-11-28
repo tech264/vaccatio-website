@@ -1,7 +1,7 @@
 import { CameraIcon } from './Icons'
 
 /* Shows the director's photo, or a dashed "photo goes here" slot until one is added.
-   size="card" → homepage card, size="profile" → directors page. */
+   size="card" → homepage card, size="profile" → large portrait in the directors section. */
 export default function PhotoSlot({ name, photo, size = 'card', className = '', style }) {
   const isCard = size === 'card'
   const box = isCard

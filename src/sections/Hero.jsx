@@ -24,7 +24,7 @@ export default function Hero({ onPlan }) {
   }
 
   const label = 'flex flex-1 flex-col border-r border-line px-3.5 py-1.5 text-xs font-bold uppercase tracking-[.06em] text-muted last-of-type:border-r-0 max-sm:px-2.5 max-sm:py-1.5'
-  const select = 'cursor-pointer appearance-none border-0 bg-white pt-1 font-sans text-[17px] font-semibold normal-case tracking-normal text-navy max-sm:text-[15px]'
+  const select = 'cursor-pointer appearance-none border-0 bg-white pt-1 font-sans text-[17px] font-semibold normal-case tracking-normal text-primary max-sm:text-[15px]'
 
   return (
     <section className="hero relative flex min-h-[calc(100vh-72px)] items-end overflow-hidden pb-16 text-white" aria-label="Introduction">
@@ -52,15 +52,15 @@ export default function Hero({ onPlan }) {
         type="button"
         onClick={toggle}
         aria-label={paused ? 'Play background video' : 'Pause background video'}
-        className="absolute right-6 bottom-6 z-[2] grid size-11 place-items-center rounded-full border-[1.5px] border-white/60 bg-[rgba(10,22,36,.35)] text-white backdrop-blur-[6px] hover:bg-[rgba(10,22,36,.6)] max-sm:right-4 max-sm:bottom-4"
+        className="absolute right-6 bottom-6 z-[2] grid size-11 place-items-center rounded-full border-[1.5px] border-white/60 bg-[rgba(0,40,34,.35)] text-white backdrop-blur-[6px] hover:bg-[rgba(0,40,34,.6)] max-sm:right-4 max-sm:bottom-4"
       >
         {paused ? <PlayIcon /> : <PauseIcon />}
       </button>
 
       <div className="wrap relative z-[1] w-full">
-        <p className="eyebrow !text-peach">Purpose-led travel from Kerala</p>
+        <p className="eyebrow !text-gold-light">Purpose-led travel from Kerala</p>
         <h1 className="max-w-[780px] text-[clamp(44px,6.2vw,84px)] max-sm:mb-7 max-sm:text-[40px]">
-          Travel with a purpose. Come back with <em className="font-normal text-peach italic">more than photos.</em>
+          Travel with a purpose. Come back with <em className="font-normal text-gold-light italic">more than photos.</em>
         </h1>
         <p className="mt-[22px] mb-8 max-w-[560px] text-[19px] text-white/86 max-sm:hidden">
           Business, study, food and leisure trips, planned and led by four directors who travel the world themselves.

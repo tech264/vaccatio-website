@@ -9,7 +9,7 @@ const FLY_MS = 14000 // flying time for the whole route (before minimums)
 const MIN_HOP_MS = 2000 // shortest flight between two stops
 const REST_MS = 1000 // pause at each stop
 const CARD_MS = 5200 // how long a card stays after the plane lands
-const PIN_COLORS = ['#E0703A', '#13283F', '#1F9D55', '#F6B48D', '#C45A27', '#7B8FA6']
+const PIN_COLORS = ['#C9A46A', '#005A4C', '#0B6E5E', '#C9A46A', '#A8834A', '#5E6B67']
 
 const reduceMotion = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -124,16 +124,16 @@ export default function RouteMap({ onPick }) {
   const pct = (p) => ({ left: `${(p.x / map.width) * 100}%`, top: `${(p.y / map.height) * 100}%` })
 
   return (
-    <section ref={sectionRef} className="section overflow-hidden bg-sand" aria-labelledby="route-title">
+    <section ref={sectionRef} className="section overflow-hidden bg-cream" aria-labelledby="route-title">
       <div className="wrap">
         <div className="text-center">
           <p className="eyebrow">One team, every country</p>
           <h2 id="route-title">
             Visa, itinerary and the people,{' '}
-            <span className="relative inline-block font-normal whitespace-nowrap text-orange italic">
+            <span className="relative inline-block font-normal whitespace-nowrap text-gold-dark italic">
               all sorted.
               <svg className="absolute -bottom-2 left-0 h-3 w-full" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M3 9 C 50 2, 120 2, 197 7" stroke="#F6B48D" strokeWidth="4" strokeLinecap="round" fill="none" />
+                <path d="M3 9 C 50 2, 120 2, 197 7" stroke="#C9A46A" strokeWidth="4" strokeLinecap="round" fill="none" />
               </svg>
             </span>
           </h2>
@@ -143,30 +143,30 @@ export default function RouteMap({ onPick }) {
         {/* On phones the map is shown larger and centred on the route (the sides are cropped) */}
         <div className="relative mx-auto mt-14 max-w-[1100px] max-sm:mt-6 max-sm:-ml-[76%] max-sm:w-[180%] max-sm:max-w-none">
           <svg viewBox={`0 0 ${map.width} ${map.height}`} className="block h-auto w-full" role="img" aria-label={`World map with a flight route from Kerala to ${stops.map((s) => s.country).join(', ')}`}>
-            <g fill="#DCCFBB">
+            <g fill="#E3DCC8">
               {map.points.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="0.36" />)}
             </g>
             {map.pins.map((p, i) => (
               <circle key={i} cx={p.x} cy={p.y} r="0.42" fill={PIN_COLORS[i % PIN_COLORS.length]} />
             ))}
-            <path ref={pathRef} d={d} fill="none" stroke="#13283F" strokeOpacity=".55" strokeWidth=".16" strokeDasharray=".7 .6" strokeLinecap="round" />
+            <path ref={pathRef} d={d} fill="none" stroke="#005A4C" strokeOpacity=".55" strokeWidth=".16" strokeDasharray=".7 .6" strokeLinecap="round" />
             {stops.map((s) => (
               <g key={s.stop}>
-                <circle cx={s.x} cy={s.y} r="1.1" fill="#E0703A" fillOpacity=".22" />
-                <circle cx={s.x} cy={s.y} r=".55" fill="#E0703A" />
+                <circle cx={s.x} cy={s.y} r="1.1" fill="#A8834A" fillOpacity=".22" />
+                <circle cx={s.x} cy={s.y} r=".55" fill="#A8834A" />
               </g>
             ))}
             {/* Kerala: home */}
-            <circle cx={home.x} cy={home.y} r="1.4" fill="#13283F" fillOpacity=".15" />
-            <circle cx={home.x} cy={home.y} r=".65" fill="#13283F" />
+            <circle cx={home.x} cy={home.y} r="1.4" fill="#005A4C" fillOpacity=".15" />
+            <circle cx={home.x} cy={home.y} r=".65" fill="#005A4C" />
             {/* Plane */}
             <g ref={planeRef} transform={`translate(${home.x} ${home.y}) scale(0.16) translate(-12 -12)`} className={reduceMotion ? 'hidden' : ''}>
-              <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="#E0703A" />
+              <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="#A8834A" />
             </g>
           </svg>
 
           {/* Home label */}
-          <span className="pointer-events-none absolute translate-x-3 -translate-y-1/2 rounded-full bg-navy px-2.5 py-1 text-[11px] font-bold whitespace-nowrap text-white max-sm:px-2 max-sm:py-0.5 max-sm:text-[9px]" style={pct(home)}>
+          <span className="pointer-events-none absolute translate-x-3 -translate-y-1/2 rounded-full bg-primary px-2.5 py-1 text-[11px] font-bold whitespace-nowrap text-white max-sm:px-2 max-sm:py-0.5 max-sm:text-[9px]" style={pct(home)}>
             Kerala
           </span>
 
@@ -179,17 +179,17 @@ export default function RouteMap({ onPick }) {
               tabIndex={visible[i] ? 0 : -1}
               aria-hidden={!visible[i]}
               style={pct(s)}
-              className={`absolute w-max -translate-x-1/2 rounded-xl bg-white px-3.5 py-2.5 text-left no-underline shadow-[0_12px_30px_rgba(19,40,63,.16)] transition-[opacity,translate,scale] duration-500 max-sm:px-2.5 max-sm:py-1.5 ${
+              className={`absolute w-max -translate-x-1/2 rounded-xl bg-white px-3.5 py-2.5 text-left no-underline shadow-[0_12px_30px_rgba(0,68,58,.16)] transition-[opacity,translate,scale] duration-500 max-sm:px-2.5 max-sm:py-1.5 ${
                 visible[i]
                   ? 'translate-y-[calc(-100%-14px)] scale-100 opacity-100'
                   : 'pointer-events-none translate-y-[calc(-100%-4px)] scale-95 opacity-0'
               }`}
             >
               <span className="flex items-center gap-3 text-[11px] font-semibold text-muted max-sm:gap-2 max-sm:text-[9px]">
-                <span className="flex items-center gap-1 text-orange-d"><PinIcon />{s.country}</span>
+                <span className="flex items-center gap-1 text-primary-light"><PinIcon />{s.country}</span>
                 <span className="flex items-center gap-1"><PlaneSmall />{s.days}</span>
               </span>
-              <span className="mt-0.5 block font-serif text-[17px] leading-tight font-semibold text-navy max-sm:text-xs">{s.title}</span>
+              <span className="mt-0.5 block font-serif text-[17px] leading-tight font-semibold text-primary max-sm:text-xs">{s.title}</span>
             </a>
           ))}
         </div>

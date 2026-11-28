@@ -13,7 +13,7 @@ export default function FeaturedTrip({ onCountry, onPlan }) {
   }
 
   return (
-    <section id="featured" className="section bg-sand">
+    <section id="featured" className="section bg-cream">
       <div className="wrap grid grid-cols-[1fr_1.05fr] items-center gap-14 max-lg:grid-cols-1">
         <div className="relative aspect-[4/5] overflow-hidden rounded-card max-sm:hidden">
           <img
@@ -30,11 +30,11 @@ export default function FeaturedTrip({ onCountry, onPlan }) {
           <div className="absolute inset-x-5 bottom-5 flex items-center justify-between gap-3 rounded-xl bg-white px-[18px] py-4">
             <div>
               <small className="block text-xs font-semibold tracking-[.06em] text-muted uppercase">Destination</small>
-              <b className="font-serif text-[22px] text-navy">{title}</b>
+              <b className="font-serif text-[22px] text-primary">{title}</b>
             </div>
             <div className="text-right">
               <small className="block text-xs font-semibold tracking-[.06em] text-muted uppercase">Duration</small>
-              <b className="font-serif text-[22px] text-navy">{exampleTrip.duration}</b>
+              <b className="font-serif text-[22px] text-primary">{exampleTrip.duration}</b>
             </div>
           </div>
         </div>
@@ -53,7 +53,7 @@ export default function FeaturedTrip({ onCountry, onPlan }) {
                 type="button"
                 aria-pressed={picked.value === c.value}
                 onClick={() => pick(c)}
-                className="rounded-full border-[1.5px] border-sand-2 bg-white px-4 py-[9px] font-sans text-sm leading-normal font-semibold text-navy transition-colors hover:border-navy aria-pressed:border-navy aria-pressed:bg-navy aria-pressed:text-white"
+                className="rounded-full border-[1.5px] border-cream-2 bg-white px-4 py-[9px] font-sans text-sm leading-normal font-semibold text-primary transition-colors hover:border-primary aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-white"
               >
                 {c.label}
               </button>
@@ -61,13 +61,13 @@ export default function FeaturedTrip({ onCountry, onPlan }) {
           </div>
 
           <p className="mt-6 text-[13px] font-bold tracking-[.06em] text-muted uppercase">{exampleTrip.title}</p>
-          <ul className="mt-3.5 mb-7 list-none border-l-2 border-dashed border-sand-2 p-0">
+          <ul className="mt-3.5 mb-7 list-none border-l-2 border-dashed border-cream-2 p-0">
             {exampleTrip.days.map((d) => (
               <li
                 key={d.day}
-                className="relative pb-[18px] pl-[26px] before:absolute before:top-1.5 before:-left-[7px] before:size-3 before:rounded-full before:bg-orange before:shadow-[0_0_0_4px_var(--color-sand)]"
+                className="relative pb-[18px] pl-[26px] before:absolute before:top-1.5 before:-left-[7px] before:size-3 before:rounded-full before:bg-gold before:shadow-[0_0_0_4px_var(--color-cream)]"
               >
-                <b className="block text-[13px] tracking-[.08em] text-orange uppercase">{d.day}</b>
+                <b className="block text-[13px] tracking-[.08em] text-primary-light uppercase">{d.day}</b>
                 <span className="font-semibold">{d.text.replace('{country}', inSentence)}</span>
               </li>
             ))}
@@ -75,7 +75,7 @@ export default function FeaturedTrip({ onCountry, onPlan }) {
 
           <div className="mb-7 flex flex-wrap gap-2">
             {exampleTrip.includes.map((i) => (
-              <span key={i} className="rounded-full border border-line bg-white px-3.5 py-[7px] text-sm font-semibold text-navy">✓ {i}</span>
+              <span key={i} className="rounded-full border border-line bg-white px-3.5 py-[7px] text-sm font-semibold text-primary">✓ {i}</span>
             ))}
           </div>
 

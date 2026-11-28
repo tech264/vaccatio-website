@@ -34,7 +34,7 @@ export default function Purposes({ onPick }) {
                 className="absolute inset-0 -z-[2] size-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
               />
               <div className="p-6">
-                {p.badge && <span className="tag !bg-orange">{p.badge}</span>}
+                {p.badge && <span className="tag !bg-gold !text-primary-dark">{p.badge}</span>}
                 <h3 className={`text-[26px] ${p.badge ? 'mt-3' : ''} max-sm:mb-3 max-sm:text-2xl`}>{p.title}</h3>
                 <p className="mt-1.5 mb-3 text-[15px] text-white/82 max-sm:hidden">{p.text}</p>
                 <span className="tag">{p.tag}</span>
