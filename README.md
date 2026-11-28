@@ -30,7 +30,7 @@ Upload **the contents of `dist/`** to your host.
 
 ## Before going live
 1. **WhatsApp number:** at the top of `src/data/site.js`, set `WHATSAPP_NUMBER` (for example `919876543210`).
-2. **Everything marked `XX` or `EDIT`** in `src/data/site.js`: stats, Dr. Huzair's list of countries, Hazeeb's company name, Foodie Sha's Reel links, CP Suhail's real quote.
+2. **Everything marked `XX` or `EDIT`** in `src/data/site.js`: stats, Dr. Huzair's list of countries, Haseeb's company name, Jaheer Sha's Instagram follower count, CP Suhail's real quote.
 3. **Director photos:** save each photo as `public/assets/img/directors/<name>.jpg` (portrait, 4:5), then set `photo: '/assets/img/directors/dr-huzair.jpg'` for that director in `src/data/directors.js`. The photo then shows in the directors section on the homepage.
 4. **Social links:** `social` in `src/data/site.js`.
 5. **Reviews:** add real Google reviews to `reviews` in `src/data/site.js`. The section shows up by itself once the list is not empty.

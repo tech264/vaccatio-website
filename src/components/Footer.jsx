@@ -30,7 +30,7 @@ export default function Footer() {
         <div className="grid grid-cols-[1.4fr_1fr_1fr_1fr] gap-8 max-lg:grid-cols-2">
           <div>
             <Logo variant="light" />
-            <p className="mt-4 max-w-[300px]">Travel with a purpose. Business, study, food and leisure trips from Kerala.</p>
+            <p className="mt-4 max-w-[300px]">Travel with a purpose. Holidays, business, study and food trips, anywhere in the world.</p>
           </div>
           {cols.map((c) => (
             <div key={c.title}>

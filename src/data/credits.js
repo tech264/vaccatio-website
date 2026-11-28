@@ -4,6 +4,9 @@ const CC = {
   by4: ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0'],
   bysa4: ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0'],
   bysa3: ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0'],
+  by2: ['CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0'],
+  by3: ['CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0'],
+  bysa2: ['CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0'],
   cc0: ['CC0', 'http://creativecommons.org/publicdomain/zero/1.0/deed.en'],
   pd: ['Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/'],
 }
@@ -29,6 +32,13 @@ export const wikimedia = [
   w('Swiss Alps Sheep.jpg', 'Elena Capelli', 'bysa4'),
   w('Cafe in Paris - 001.jpg', 'Nicolas Vigier', 'cc0'),
   w('Departures board at Canberra Airport February 2020.jpg', 'Nick-D', 'bysa4'),
+  w('DubaiCreek-BurjDubai-July2012-01.JPG', 'Rehman Abubakr', 'bysa4'),
+  w('Rice terrace of Tegallalan 200507-2.jpg', 'Unknown author', 'bysa3'),
+  w('Little Island in the Ko Phi Phi.jpg', 'Federico Mazzini', 'bysa4'),
+  w('Balloons Rise at Dawn - Goreme - Cappadocia - Turkey - 01 (5761553806).jpg', 'Adam Jones', 'bysa2'),
+  w('Lake Kawaguchiko Sakura Mount Fuji 4.JPG', 'Midori', 'by3'),
+  w('Oia Santorini 2023.jpg', 'Skigo Wedding Stories', 'by4'),
+  w('Hotel Marina Bay Sands, Marina Bay, Singapur, 2023-08-17, DD 73-75 HDR.jpg', 'Diego Delso', 'bysa4'),
 ]
 
 export const pexelsVideo = [

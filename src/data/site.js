@@ -25,14 +25,14 @@ export const photoSrcSet = (id) =>
 
 /* Used by the hero trip finder and the enquiry form */
 export const purposeOptions = [
+  'Holiday',
   'Business discovery',
   'Study abroad visit',
   'Food trail',
   'Leadership retreat',
   'Medical conference',
-  'Holiday',
 ]
-export const finderPlaces = ['France', 'Germany', 'Switzerland', 'Dubai', 'Maldives', 'Anywhere']
+export const finderPlaces = ['Anywhere', 'Dubai', 'Thailand', 'Bali', 'Turkey', 'Japan', 'Singapore', 'Maldives', 'Switzerland', 'France', 'Greece', 'Kashmir']
 
 export const heroFacts = [
   { value: '5,00,000+', label: 'visas handled by our team' },
@@ -40,12 +40,18 @@ export const heroFacts = [
   { value: '6', label: 'kinds of purpose trips' },
 ]
 
-/* "Why are you travelling?" cards */
+/* "Why are you travelling?" cards. The first one (Holidays) is shown bigger and highlighted. */
 export const purposes = [
+  {
+    key: 'holiday', title: 'Holidays', purpose: 'Holiday', href: '#journeys',
+    text: 'Family trips, honeymoons and friends’ getaways, to the world’s favourite places.',
+    badge: 'Holidays first', tag: 'For everyone', h: 1334, featured: true,
+    alt: 'White sandbank in a turquoise lagoon',
+  },
   {
     key: 'business', title: 'Business discovery', purpose: 'Business discovery', href: '#featured',
     text: 'Trade fairs, markets and meetings with founders, in any country.',
-    badge: 'Most asked', tag: 'Led by Hazeeb', h: 1334,
+    tag: 'Led by Haseeb', h: 1334,
     alt: 'Visitors browsing stalls at a busy trade fair',
   },
   {
@@ -57,7 +63,7 @@ export const purposes = [
   {
     key: 'food', title: 'Food trails', purpose: 'Food trail', href: '#enquire',
     text: 'Eat where the locals eat, with a camera rolling.',
-    tag: 'Led by Foodie Sha', h: 1500,
+    tag: 'Led by Jaheer Sha', h: 1500,
     alt: 'Cooks smiling at a night food stall',
   },
   {
@@ -71,12 +77,6 @@ export const purposes = [
     text: 'Conferences, hospital visits and CME tours.',
     tag: 'Led by Dr. Huzair', h: 1500,
     alt: 'Doctor presenting to an audience',
-  },
-  {
-    key: 'holiday', title: 'Holidays', purpose: null, href: '#journeys',
-    text: 'Family trips, honeymoons and friends’ getaways.',
-    tag: 'For everyone', h: 1334,
-    alt: 'White sandbank in a turquoise lagoon',
   },
 ]
 
@@ -107,11 +107,20 @@ export const exampleTrip = {
   includes: ['Visa', 'Flights', 'Hotels', 'Meetings arranged', 'Malayalam-speaking guide'],
 }
 
+/* "Popular journeys". photo = the id in public/assets/img/photo-<id>-960.webp (3:4) */
 export const journeys = [
+  { title: 'Dubai', text: '5 days · Burj Khalifa, desert safari', photo: 'f41102018', h: 1280, srcset: true, alt: 'Dubai Creek with the Burj Khalifa on the skyline' },
+  { title: 'Thailand', text: '6 days · Bangkok, Phuket, Phi Phi', photo: 'f68489357', h: 1280, srcset: true, alt: 'Green island in clear turquoise water' },
+  { title: 'Bali', text: '6 days · Ubud, rice terraces, beaches', photo: 'f250383', h: 1280, srcset: true, alt: 'Palm trees above green rice terraces' },
+  { title: 'Turkey', text: '8 days · Istanbul, Cappadocia', photo: 'f64144506', h: 1280, srcset: true, alt: 'Hot-air balloons rising at dawn' },
   { title: 'Switzerland', text: '7 days · Lucerne, Interlaken', photo: 'f95541390', h: 540, srcset: true, alt: 'Green alpine meadow below snowy peaks' },
   { title: 'Maldives', text: '5 days · Water villa stay', photo: 'f64964865', h: 540, srcset: true, alt: 'Lagoon and jetty in the Maldives' },
+  { title: 'Japan', text: '8 days · Tokyo, Kyoto, Mount Fuji', photo: 'f10283874', h: 1280, srcset: true, alt: 'Snowy Mount Fuji over a lake with cherry blossom' },
+  { title: 'Singapore', text: '4 days · Marina Bay, Sentosa', photo: 'f137547101', h: 1280, srcset: true, alt: 'Marina Bay lit up at night' },
+  { title: 'Greece', text: '7 days · Athens, Santorini', photo: 'f159090912', h: 1280, srcset: true, alt: 'White houses and blue domes on a cliff above the sea' },
   { title: 'Paris', text: '6 days · City and Versailles', photo: 'f82067689', h: 720, srcset: false, alt: 'Historic tower in Paris at dusk' },
   { title: 'Europe combo', text: '12 days · 4 countries', photo: 'f33137712', h: 718, srcset: true, alt: 'Alpine village with mountains' },
+  { title: 'Kashmir', text: '6 days · Srinagar, Gulmarg', photo: 'kashmir', h: 1280, srcset: true, alt: 'Houseboats on a lake below snowy mountains' },
 ]
 
 /* "All sorted" world map: the plane flies from Kochi through each stop in this order.
@@ -136,7 +145,7 @@ export const visas = [
 export const steps = [
   { title: 'Tell us why', text: 'Business, study, food or rest. One WhatsApp message is enough.' },
   { title: 'We plan it', text: 'Route, hotels, meetings and visits, shaped around your purpose.' },
-  { title: 'We do the visa', text: 'Documents, appointments and follow-ups, handled by Hazeeb’s team.' },
+  { title: 'We do the visa', text: 'Documents, appointments and follow-ups, handled by Haseeb’s team.' },
   { title: 'You travel', text: 'With a guide, a group, or one of our directors on the big trips.' },
 ]
 
