@@ -25,7 +25,7 @@ export const directors = [
     bio: 'A doctor, global career coach and career analyst who has guided more than 5,000 students into MBBS admissions abroad. He has walked the campuses, hospitals and cities that most students and parents only read about, and he leads the trips that need that kind of eye.',
     stats: [
       { value: '5,000+', label: 'MBBS abroad admissions' },
-      { value: 'XX', label: 'countries travelled' }, // EDIT
+      { value: '30+', label: 'countries travelled' },
     ],
     lists: [
       // EDIT: check this list against the countries he has really visited
@@ -59,12 +59,12 @@ export const directors = [
     photo: '/assets/img/directors/jaheer-sha.webp',
     role: 'Food and travel influencer',
     instagram: { handle: '@foodie_sha_', href: 'https://www.instagram.com/foodie_sha_/reels/' },
-    cardStat: { value: 'XXk', label: 'followers on Instagram' }, // EDIT
+    cardStat: { value: '342k', label: 'followers on Instagram' },
     cardLeads: 'Leads: food trails',
     bio: 'Known on Instagram as Foodie Sha, he is one of Kerala’s best-known food and travel creators. He finds the dishes, streets and small kitchens that never make it into a guidebook, and on a Vaccatio food trail you eat where he eats.',
     stats: [
-      { value: 'XXk', label: 'followers on Instagram' }, // EDIT
-      { value: 'XX', label: 'countries travelled' }, // EDIT
+      { value: '342k', label: 'followers on Instagram' },
+      { value: '30+', label: 'countries travelled' },
     ],
     lists: [
       { label: 'Best countries to travel and eat', items: ['Thailand', 'Turkey', 'Japan', 'Malaysia', 'Indonesia (Bali)', 'Vietnam', 'UAE', 'Georgia', '+ more'] },
