@@ -36,7 +36,7 @@ export const finderPlaces = ['Anywhere', 'Dubai', 'Thailand', 'Bali', 'Turkey', 
 
 export const heroFacts = [
   { value: '5,00,000+', label: 'visas handled by our team' },
-  { value: 'XX', label: 'countries our directors have travelled' }, // EDIT
+  { value: '58+', label: 'countries our directors have travelled' },
   { value: '6', label: 'kinds of purpose trips' },
 ]
 
