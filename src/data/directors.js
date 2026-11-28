@@ -25,7 +25,7 @@ export const directors = [
     bio: 'A doctor, global career coach and career analyst who has guided more than 5,000 students into MBBS admissions abroad. He has walked the campuses, hospitals and cities that most students and parents only read about, and he leads the trips that need that kind of eye.',
     stats: [
       { value: '5,000+', label: 'MBBS abroad admissions' },
-      { value: '30+', label: 'countries travelled' },
+      { value: '36+', label: 'countries travelled' },
     ],
     lists: [
       // EDIT: check this list against the countries he has really visited
