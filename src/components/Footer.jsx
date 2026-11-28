@@ -53,7 +53,6 @@ export default function Footer() {
         </div>
         <div className="mt-12 flex flex-wrap justify-between gap-4 border-t border-white/10 pt-6 text-[13px]">
           <span>© {new Date().getFullYear()} Vaccatio</span>
-          <Link to="/credits" className="underline underline-offset-[3px] hover:text-gold-light">Photo credits</Link>
         </div>
       </div>
     </footer>
