@@ -15,7 +15,7 @@ import { purposeOptions } from '../data/site'
 export default function Home() {
   usePageTitle(
     'Vaccatio · Travel with a purpose',
-    'Business, study, food and leisure trips from Kerala, planned and led by people who travel themselves.',
+    'Holidays, business, study and food trips anywhere in the world, planned and led by people who travel themselves.',
   )
 
   /* The enquiry form is filled from the hero finder, the purpose cards and the country picker */

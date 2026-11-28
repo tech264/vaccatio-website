@@ -58,7 +58,7 @@ export default function Hero({ onPlan }) {
       </button>
 
       <div className="wrap relative z-[1] w-full">
-        <p className="eyebrow !text-gold-light">Purpose-led travel from Kerala</p>
+        <p className="eyebrow !text-gold-light">Purpose-led travel, anywhere in the world</p>
         <h1 className="max-w-[780px] text-[clamp(44px,6.2vw,84px)] max-sm:mb-7 max-sm:text-[40px]">
           Travel with a purpose. Come back with <em className="font-normal text-gold-light italic">more than photos.</em>
         </h1>
