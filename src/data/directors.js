@@ -19,12 +19,12 @@ export const directors = [
     id: 'dr-huzair',
     name: 'Dr. Huzair',
     photo: '/assets/img/directors/dr-huzair.webp',
-    role: 'MD of Dr.Expert Edulinks · Global career coach & career analyst',
-    cardStat: { value: '500+', label: 'students placed in MBBS abroad' },
+    role: 'Global career coach & career analyst',
+    cardStat: { value: '5,000+', label: 'students placed in MBBS abroad' },
     cardLeads: 'Leads: study visits · medical tours',
-    bio: 'A doctor and the Managing Director of Dr.Expert Edulinks, he has guided more than 500 students into MBBS admissions abroad. As a global career coach and career analyst, he has walked the campuses, hospitals and cities that most students and parents only read about, and he leads the trips that need that kind of eye.',
+    bio: 'A doctor, global career coach and career analyst who has guided more than 5,000 students into MBBS admissions abroad. He has walked the campuses, hospitals and cities that most students and parents only read about, and he leads the trips that need that kind of eye.',
     stats: [
-      { value: '500+', label: 'MBBS abroad admissions' },
+      { value: '5,000+', label: 'MBBS abroad admissions' },
       { value: 'XX', label: 'countries travelled' }, // EDIT
     ],
     lists: [
@@ -37,10 +37,10 @@ export const directors = [
     id: 'haseeb',
     name: 'Haseeb',
     photo: '/assets/img/directors/haseeb.webp',
-    role: 'Director, Cloud Travel Solutions · Visa expert',
+    role: 'Visa expert · Travel management',
     cardStat: { value: '5,00,000+', label: 'visa applications handled across many countries' },
     cardLeads: 'Leads: business trips · visas',
-    bio: 'Director of Cloud Travel Solutions, a Bangalore-based travel management and visa consultancy, with more than 12 years in the travel industry. He has handled over 5 lakh visa applications across many countries and visa types, including the ones where most applications get refused, and has travelled to 58+ countries himself.',
+    bio: 'A visa and travel management expert based in Bangalore, with more than 12 years in the travel industry. He has handled over 5 lakh visa applications across many countries and visa types, including the ones where most applications get refused, and has travelled to 58+ countries himself.',
     stats: [
       { value: '5,00,000+', label: 'visa applications' },
       { value: '58+', label: 'countries travelled' },
@@ -79,10 +79,10 @@ export const directors = [
     cardStat: { value: '1,00,000+', label: 'people trained in workshops and teams' },
     cardLeads: 'Leads: leadership retreats',
     quote: '“A trip changes you only when you go with a reason.”', // EDIT: a real line he uses
-    bio: 'Managing Director of MARK Career Academy, one of Kerala’s well-known life-skills institutions, a motivational speaker, corporate trainer and Himalayan mountaineer. He has trained more than one lakh students, parents, teachers and corporate teams across India and the Middle East, using games, stories and activities instead of lectures. A certified NLP outbound trainer and counsellor, he holds an MBA, an MFA and an IAB (UK) qualification, and is active in CIGI, JCI and the Human Rights Protection Council, Kerala.',
+    bio: 'A motivational speaker, corporate trainer and Himalayan mountaineer. He has trained more than one lakh students, parents, teachers and corporate teams across India and the Middle East, using games, stories and activities instead of lectures. A certified NLP outbound trainer and counsellor, he holds an MBA, an MFA and an IAB (UK) qualification, and is active in CIGI, JCI and the Human Rights Protection Council, Kerala.',
     stats: [
       { value: '1,00,000+', label: 'people trained' },
-      { value: 'MD', label: 'MARK Career Academy' },
+      { value: 'NLP', label: 'certified outbound trainer' },
     ],
     lists: [
       { label: 'Topics', items: ['Career planning', 'Goal setting', 'Leadership', 'Team building', 'NLP', 'MBTI', 'Stress management', 'Communication', 'Conflict management'] },
