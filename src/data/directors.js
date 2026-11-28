@@ -19,13 +19,13 @@ export const directors = [
     id: 'dr-huzair',
     name: 'Dr. Huzair',
     photo: '/assets/img/directors/dr-huzair.webp',
-    role: 'Doctor · Professor · Traveller',
-    cardStat: { value: 'XX', label: 'countries travelled, and still counting' }, // EDIT
+    role: 'MD of Dr.Expert Edulinks · Global career coach & career analyst',
+    cardStat: { value: '500+', label: 'students placed in MBBS abroad' },
     cardLeads: 'Leads: study visits · medical tours',
-    bio: 'A doctor and professor who has made travel a second profession. He has walked the campuses, hospitals and cities that most students and doctors only read about, and he leads the trips that need that kind of eye.',
+    bio: 'A doctor and the Managing Director of Dr.Expert Edulinks, he has guided more than 500 students into MBBS admissions abroad. As a global career coach and career analyst, he has walked the campuses, hospitals and cities that most students and parents only read about, and he leads the trips that need that kind of eye.',
     stats: [
+      { value: '500+', label: 'MBBS abroad admissions' },
       { value: 'XX', label: 'countries travelled' }, // EDIT
-      { value: 'XX', label: 'universities visited' }, // EDIT
     ],
     lists: [
       // EDIT: check this list against the countries he has really visited
@@ -37,16 +37,17 @@ export const directors = [
     id: 'haseeb',
     name: 'Haseeb',
     photo: '/assets/img/directors/haseeb.webp',
-    role: 'Visa expert',
-    cardStat: { value: '5,00,000+', label: 'visas set up across different countries' },
+    role: 'Director, Cloud Travel Solutions · Visa expert',
+    cardStat: { value: '5,00,000+', label: 'visa applications handled across many countries' },
     cardLeads: 'Leads: business trips · visas',
-    // EDIT: add his company name if he wants it shown
-    bio: 'Director of one of South India’s well-known travel and visa companies. Over the years his team has set up more than 5,00,000 visas, including for the countries where most applications get refused, so the hardest part of your trip is already his daily work.',
+    bio: 'Director of Cloud Travel Solutions, a Bangalore-based travel management and visa consultancy, with more than 12 years in the travel industry. He has handled over 5 lakh visa applications across many countries and visa types, including the ones where most applications get refused, and has travelled to 58+ countries himself.',
     stats: [
-      { value: '5,00,000+', label: 'visas set up' },
-      { value: 'XX+', label: 'countries covered' }, // EDIT
+      { value: '5,00,000+', label: 'visa applications' },
+      { value: '58+', label: 'countries travelled' },
+      { value: '12+', label: 'years in travel' },
     ],
     lists: [
+      { label: 'Expertise', items: ['Visa consultancy', 'Travel management', 'Budget-friendly trips', 'Custom itineraries', 'End-to-end travel'] },
       { label: 'Hard-to-get visas he handles', items: ['USA', 'United Kingdom', 'Canada', 'Schengen (Europe)', 'Australia', 'New Zealand', 'Japan', 'China'], highlight: true },
       { label: 'Also', items: ['UAE', 'Singapore', 'Malaysia', 'Thailand', '+ more'] },
       { label: 'Trips he leads', items: ['Business discovery', 'Visa assistance'], filled: true },
@@ -74,11 +75,11 @@ export const directors = [
     id: 'cp-suhail',
     name: 'CP Suhail',
     photo: '/assets/img/directors/cp-suhail.webp',
-    role: 'Trainer · Himalayan mountaineer',
+    role: 'Motivational speaker · Corporate trainer · Himalayan mountaineer',
     cardStat: { value: '1,00,000+', label: 'people trained in workshops and teams' },
     cardLeads: 'Leads: leadership retreats',
     quote: '“A trip changes you only when you go with a reason.”', // EDIT: a real line he uses
-    bio: 'Managing Director of MARK Career Academy, one of Kerala’s well-known life-skills institutions, and a Himalayan mountaineer. He has trained more than one lakh students, parents, teachers and corporate teams across India and the Middle East, using games, stories and activities instead of lectures. A certified NLP outbound trainer and counsellor, he holds an MBA, an MFA and an IAB (UK) qualification, and is active in CIGI, JCI and the Human Rights Protection Council, Kerala.',
+    bio: 'Managing Director of MARK Career Academy, one of Kerala’s well-known life-skills institutions, a motivational speaker, corporate trainer and Himalayan mountaineer. He has trained more than one lakh students, parents, teachers and corporate teams across India and the Middle East, using games, stories and activities instead of lectures. A certified NLP outbound trainer and counsellor, he holds an MBA, an MFA and an IAB (UK) qualification, and is active in CIGI, JCI and the Human Rights Protection Council, Kerala.',
     stats: [
       { value: '1,00,000+', label: 'people trained' },
       { value: 'MD', label: 'MARK Career Academy' },
