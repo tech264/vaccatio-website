@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Vaccatio design tokens. Change a colour here and it changes
+   everywhere (bg-navy, text-orange, border-line, ...).
+   Breakpoints: max-lg = 1000px and below, max-sm = 620px and below.
+   ============================================================ */
+@theme {
+  --breakpoint-sm: 621px;
+  --breakpoint-lg: 1001px;
+
+  --color-navy: #13283F;
+  --color-navy-2: #1C3956;
+  --color-night: #0D1C2D;
+  --color-orange: #E0703A;
+  --color-orange-d: #C45A27;
+  --color-peach: #F6B48D;
+  --color-sand: #F5EFE6;
+  --color-sand-2: #EBE2D4;
+  --color-ink: #1A1D21;
+  --color-muted: #5D646C;
+  --color-line: #E3DACB;
+  --color-wa: #1F9D55;
+  --color-wa-d: #178246;
+  --color-error: #B3261E;
+
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+
+  --radius-card: 14px;
+
+  /* Text sizes keep the page's 1.6 line-height, like the original design */
+  --text-xs--line-height: inherit;
+  --text-sm--line-height: inherit;
+  --text-base--line-height: inherit;
+  --text-lg--line-height: inherit;
+  --text-xl--line-height: inherit;
+  --text-2xl--line-height: inherit;
+  --text-5xl--line-height: inherit;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  @media (pointer: fine) { html { overscroll-behavior: none; } }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: #fff;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+  }
+  h2 { font-size: clamp(32px, 4vw, 48px); }
+  [id] { scroll-margin-top: 84px; }
+  a, button, select { touch-action: manipulation; -webkit-tap-highlight-color: rgba(224, 112, 58, .2); }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-orange); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .wrap { max-width: 1200px; margin-inline: auto; padding-inline: 24px; }
+  .section { padding-block: 96px; }
+  @media (max-width: 620px) {
+    .wrap { padding-inline: 16px; }
+    .section { padding-block: 56px; }
+  }
+
+  .eyebrow {
+    margin: 0 0 14px;
+    font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--color-orange);
+  }
+  .lead { margin: 16px 0 0; max-width: 620px; font-size: 18px; color: var(--color-muted); }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; border-radius: 999px; border: 1.5px solid transparent;
+    font: 600 15px var(--font-sans); text-decoration: none; cursor: pointer;
+    transition-property: transform, background-color, color, border-color; transition-duration: .15s;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(0) scale(.98); }
+  .btn-primary { background: var(--color-orange); color: #fff; }
+  .btn-primary:hover { background: var(--color-orange-d); }
+  .btn-ghost { border-color: currentColor; }
+  .btn-light { background: #fff; color: var(--color-orange-d); }
+  .btn-light:hover { background: var(--color-sand); }
+  .btn-wa { background: var(--color-wa); color: #fff; padding: 11px 18px; font-size: 14px; }
+  .btn-wa:hover { background: var(--color-wa-d); }
+
+  .tag {
+    display: inline-block; padding: 5px 11px; border-radius: 999px;
+    font-size: 12px; font-weight: 700; background: rgba(255, 255, 255, .16); backdrop-filter: blur(6px);
+  }
+
+  /* Photo slot shown until a real director photo is added */
+  .photo-slot {
+    position: relative; overflow: hidden; flex: none;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    border: 2px dashed currentColor; text-align: center; font-weight: 600; opacity: .85;
+  }
+  .photo-slot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .photo-slot:has(img) { border: none; opacity: 1; }
+
+  /* Passport stamps on Hazeeb's cards */
+  .stamp {
+    position: absolute; display: grid; place-items: center;
+    border: 3px solid; border-radius: 50%;
+    font-size: 11px; font-weight: 800; letter-spacing: .1em; line-height: 1.2; text-align: center; opacity: .5;
+  }
+
+  .field {
+    padding: 13px 14px; border: 1px solid var(--color-line); border-radius: 10px;
+    background: #fff; color: var(--color-ink); font: 500 16px var(--font-sans);
+  }
+  .field[aria-invalid="true"] { border-color: var(--color-error); }
+
+  .skip { position: absolute; left: -999px; top: 8px; z-index: 99; background: #fff; padding: 8px 14px; }
+  .skip:focus { left: 8px; }
+}
+
+/* Decorative layers that are easier to read as CSS than as utilities */
+.hero-shade {
+  background:
+    linear-gradient(90deg, rgba(10, 22, 36, .78) 0%, rgba(10, 22, 36, .4) 45%, rgba(10, 22, 36, 0) 100%),
+    linear-gradient(0deg, rgba(10, 22, 36, .55), transparent 40%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero { background: #13283F url(/assets/video/hero-poster.jpg) center / cover; }
+}
+.card-shade::after {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(0deg, rgba(10, 22, 36, .88), rgba(10, 22, 36, .05) 60%);
+}
+.dots-14 {
+  background-image: radial-gradient(rgba(255, 255, 255, .14) 1.2px, transparent 1.3px);
+  background-size: 14px 14px;
+}
+.dots-16 {
+  background-image: radial-gradient(rgba(255, 255, 255, .1) 1.2px, transparent 1.3px);
+  background-size: 16px 16px;
+}
+/* Phones: a grid of cards becomes one swipeable row (the next card peeks in). */
+@media (max-width: 620px) {
+  .rail {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: -16px;
+    padding-inline: 16px;
+    scroll-padding-inline: 16px;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  .rail::-webkit-scrollbar { display: none; }
+  .rail > * { flex: 0 0 var(--rail-w, 80%); scroll-snap-align: start; }
+}
+
+.reel-play::after {
+  content: "▶"; position: absolute; left: 8px; bottom: 6px;
+  color: #fff; font-size: 12px; text-shadow: 0 1px 4px rgba(0, 0, 0, .6);
+}
