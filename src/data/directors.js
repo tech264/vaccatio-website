@@ -59,6 +59,7 @@ export const directors = [
     photo: '/assets/img/directors/jaheer-sha.webp',
     role: 'Food and travel influencer',
     instagram: { handle: '@foodie_sha_', href: 'https://www.instagram.com/foodie_sha_/reels/' },
+    youtube: { handle: '@FoodieSha', href: 'https://www.youtube.com/@FoodieSha' },
     cardStat: { value: '342k', label: 'followers on Instagram' },
     cardLeads: 'Leads: food trails',
     bio: 'Known on Instagram as Foodie Sha, he is one of Kerala’s best-known food and travel creators. He finds the dishes, streets and small kitchens that never make it into a guidebook, and on a Vacatio food trail you eat where he eats.',
