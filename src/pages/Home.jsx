@@ -14,7 +14,7 @@ import { purposeOptions } from '../data/site'
 
 export default function Home() {
   usePageTitle(
-    'Vaccatio · Travel with a purpose',
+    'Vacatio · Travel with a purpose',
     'Holidays, business, study and food trips anywhere in the world, planned and led by people who travel themselves.',
   )
 

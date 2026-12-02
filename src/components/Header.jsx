@@ -77,7 +77,7 @@ export default function Header() {
           ))}
         </ul>
         <div className="flex items-center gap-2.5">
-          <a className="btn btn-wa" href={waLink("Hi Vaccatio, I'd like to plan a trip.")} target="_blank" rel="noopener">
+          <a className="btn btn-wa" href={waLink("Hi Vacatio, I'd like to plan a trip.")} target="_blank" rel="noopener">
             <WhatsAppIcon />
             <span className="max-sm:hidden">WhatsApp us</span>
           </a>

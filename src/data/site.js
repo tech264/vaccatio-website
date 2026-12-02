@@ -1,5 +1,5 @@
 /* ==========================================================
-   VACCATIO – ALL WEBSITE TEXT AND SETTINGS LIVE HERE.
+   VACATIO – ALL WEBSITE TEXT AND SETTINGS LIVE HERE.
    Edit this file to change numbers, names, trips or links.
    Things still to fill in are marked XX or "EDIT".
    ========================================================== */

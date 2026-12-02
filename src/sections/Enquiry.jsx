@@ -23,7 +23,7 @@ export default function Enquiry({ form, setField, nameRef }) {
       return
     }
     const lines = [
-      "Hi Vaccatio, I'd like to plan a trip.",
+      "Hi Vacatio, I'd like to plan a trip.",
       `Name: ${form.name.trim()}`,
       `Phone: ${form.tel.trim()}`,
       `Purpose: ${form.purpose}`,
@@ -43,7 +43,7 @@ export default function Enquiry({ form, setField, nameRef }) {
           <p className="eyebrow">Plan your trip</p>
           <h2>Tell us your reason.<br />We’ll reply within a day.</h2>
           <p className="lead max-sm:hidden">Or message us on WhatsApp and talk to a real person, in Malayalam or English.</p>
-          <a className="btn btn-wa mt-7 max-sm:mt-5 !px-6 !py-[15px] !text-[15px]" href={waLink('Hi Vaccatio, I’d like to plan a trip.')} target="_blank" rel="noopener">
+          <a className="btn btn-wa mt-7 max-sm:mt-5 !px-6 !py-[15px] !text-[15px]" href={waLink('Hi Vacatio, I’d like to plan a trip.')} target="_blank" rel="noopener">
             Chat on WhatsApp
           </a>
         </div>

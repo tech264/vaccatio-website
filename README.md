@@ -1,6 +1,6 @@
-# Vaccatio website (React + Tailwind)
+# Vacatio website (React + Tailwind)
 
-The approved Vaccatio design built with **React 19, Vite 6, Tailwind CSS v4 and React Router 7**.
+The approved Vacatio design built with **React 19, Vite 6, Tailwind CSS v4 and React Router 7**.
 The plain HTML version is still in `AI Video Editor/vaccatio-website/`.
 
 ## Run it on your computer
