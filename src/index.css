@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 /* ============================================================
-   Vaccatio design tokens. Change a colour here and it changes
+   Vacatio design tokens. Change a colour here and it changes
    everywhere (bg-primary, text-gold-dark, border-line, ...).
-   Brand: deep emerald green + gold, from the Vaccatio logo.
+   Brand: deep emerald green + gold, from the Vacatio logo.
    Breakpoints: max-lg = 1000px and below, max-sm = 620px and below.
    ============================================================ */
 @theme {

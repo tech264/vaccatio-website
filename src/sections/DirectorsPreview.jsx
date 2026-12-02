@@ -95,7 +95,7 @@ export default function DirectorsPreview() {
       <div className="wrap">
         <p className="eyebrow">The people behind your trip</p>
         <h2><span className="text-gold-light">Four directors.</span><br />Four ways of seeing the world.</h2>
-        <p className="lead !text-white/70 max-sm:hidden">Vaccatio is run by four directors, not a call centre. Each of them leads the kind of trip they know best, and travels with you on the big ones.</p>
+        <p className="lead !text-white/70 max-sm:hidden">Vacatio is run by four directors, not a call centre. Each of them leads the kind of trip they know best, and travels with you on the big ones.</p>
 
         <div className="rail mt-12 grid auto-rows-[minmax(300px,auto)] grid-cols-[1.25fr_1fr] gap-5 [--rail-w:86%] max-lg:grid-cols-1 max-sm:mt-6">
           {/* Dr. Huzair: route map */}
