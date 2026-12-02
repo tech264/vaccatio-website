@@ -1,11 +1,13 @@
 import PhotoSlot from '../components/PhotoSlot'
-import { InstagramIcon } from '../components/Icons'
+import { InstagramIcon, YouTubeIcon } from '../components/Icons'
 import { directors, shaCardTiles } from '../data/directors'
 
 /* Each director's card has its own look: a route map, passport stamps, Reels, a quote.
    All words and numbers come from src/data/directors.js. */
 
 const byId = Object.fromEntries(directors.map((d) => [d.id, d]))
+
+const social = 'inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark no-underline hover:underline'
 
 /* badge = classes for the "Director" pill, so it stands out on every card colour */
 function Who({ d, slotStyle, badge, className = '' }) {
@@ -18,11 +20,19 @@ function Who({ d, slotStyle, badge, className = '' }) {
         </span>
         <h3 className="text-[26px]">{d.name}</h3>
         <p className="mt-0.5 text-sm opacity-75">{d.role}</p>
-        {d.instagram && (
-          <a href={d.instagram.href} target="_blank" rel="noopener" aria-label={`${d.name} on Instagram`}
-            className="mt-2 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark no-underline hover:underline">
-            <InstagramIcon /> {d.instagram.handle}
-          </a>
+        {(d.instagram || d.youtube) && (
+          <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+            {d.instagram && (
+              <a href={d.instagram.href} target="_blank" rel="noopener" aria-label={`${d.name} on Instagram`} className={social}>
+                <InstagramIcon /> {d.instagram.handle}
+              </a>
+            )}
+            {d.youtube && (
+              <a href={d.youtube.href} target="_blank" rel="noopener" aria-label={`${d.name} on YouTube`} className={social}>
+                <YouTubeIcon /> {d.youtube.handle}
+              </a>
+            )}
+          </div>
         )}
       </div>
     </div>
