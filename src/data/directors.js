@@ -60,10 +60,11 @@ export const directors = [
     role: 'Food and travel influencer',
     instagram: { handle: '@foodie_sha_', href: 'https://www.instagram.com/foodie_sha_/reels/' },
     youtube: { handle: '@FoodieSha', href: 'https://www.youtube.com/@FoodieSha' },
-    cardStat: { value: '342k', label: 'followers on Instagram' },
+    cardStat: { value: '1.24M', label: 'YouTube subscribers · 342k on Instagram' },
     cardLeads: 'Leads: food trails',
-    bio: 'Known on Instagram as Foodie Sha, he is one of Kerala’s best-known food and travel creators. He finds the dishes, streets and small kitchens that never make it into a guidebook, and on a Vacatio food trail you eat where he eats.',
+    bio: 'Known as Foodie Sha to 1.24 million YouTube subscribers and 342k Instagram followers, he is one of Kerala’s best-known food and travel creators. He finds the dishes, streets and small kitchens that never make it into a guidebook, and on a Vacatio food trail you eat where he eats.',
     stats: [
+      { value: '1.24M', label: 'YouTube subscribers' },
       { value: '342k', label: 'followers on Instagram' },
       { value: '30+', label: 'countries travelled' },
     ],
