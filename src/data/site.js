@@ -8,11 +8,11 @@
    Example for +91 98765 43210 → "919876543210" */
 export const WHATSAPP_NUMBER = '919961739000'
 
-/* EDIT: social links (footer and director pages) */
+/* Vacatio's social links, shown in the footer */
 export const social = {
-  instagram: '#',
-  youtube: '#',
-  facebook: '#',
+  instagram: 'https://www.instagram.com/vacatio____/',
+  facebook: 'https://www.facebook.com/share/1EgnKnFMpx/',
+  linkedin: 'https://www.linkedin.com/in/vacatio-travels-27b028454',
 }
 
 const img = (name) => `/assets/img/${name}`
