@@ -45,9 +45,9 @@ export default function Footer() {
           <div>
             <h3 className="mb-3 font-sans text-[15px] font-bold text-white">Follow</h3>
             <ul className="m-0 list-none p-0 leading-loose">
-              <li><a className={a} href={social.instagram}>Instagram</a></li>
-              <li><a className={a} href={social.youtube}>YouTube</a></li>
-              <li><a className={a} href={social.facebook}>Facebook</a></li>
+              <li><a className={a} href={social.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a className={a} href={social.facebook} target="_blank" rel="noopener noreferrer">Facebook</a></li>
+              <li><a className={a} href={social.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
             </ul>
           </div>
         </div>
