@@ -6,7 +6,7 @@
 
 /* EDIT: your WhatsApp number, country code first, digits only.
    Example for +91 98765 43210 → "919876543210" */
-export const WHATSAPP_NUMBER = '91XXXXXXXXXX'
+export const WHATSAPP_NUMBER = '919961739000'
 
 /* EDIT: social links (footer and director pages) */
 export const social = {
